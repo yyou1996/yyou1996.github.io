@@ -50,8 +50,8 @@ I am fortunate to work alongside the following talented scholars:
 <div class="lab-grid">
 
   <div class="lab-member">
-    <img src="{{ '/images/dongshanwang.jpg' | relative_url }}" alt="Dongshan Wang">
-    <div class="name">Dongshan Wang (王栋杉)</div>
+    <img src="{{ '/images/yuhaoye.jpg' | relative_url }}" alt="Yuhao Ye">
+    <div class="name">Yuhao Ye (叶宇皓)</div>
     <div class="role">PhD, 2026/08 – Present</div>
   </div>
 
@@ -62,9 +62,15 @@ I am fortunate to work alongside the following talented scholars:
   </div>
 
   <div class="lab-member">
-    <img src="{{ '/images/yuhaoye.jpg' | relative_url }}" alt="Yuhao Ye">
-    <div class="name">Yuhao Ye (叶宇皓)</div>
+    <img src="{{ '/images/dongshanwang.jpg' | relative_url }}" alt="Dongshan Wang">
+    <div class="name">Dongshan Wang (王栋杉)</div>
     <div class="role">PhD, 2026/08 – Present</div>
+  </div>
+
+  <div class="lab-member">
+    <img src="{{ '/images/zongtingwei.jpg' | relative_url }}" alt="Zongting Wei">
+    <div class="name">Zongting Wei (韦宗廷)</div>
+    <div class="role">RA, 2025/09 – Present</div>
   </div>
 
   <div class="lab-member">
@@ -74,9 +80,27 @@ I am fortunate to work alongside the following talented scholars:
   </div>
 
   <div class="lab-member">
-    <img src="{{ '/images/zongtingwei.jpg' | relative_url }}" alt="Zongting Wei">
-    <div class="name">Zongting Wei (韦宗廷)</div>
-    <div class="role">RA, 2025/09 – Present</div>
+    <img src="{{ '' | relative_url }}" alt="">
+    <div class="name">Ruyue Huang (黄洳悦)</div>
+    <div class="role">RA, 2026/07 – Present</div>
+  </div>
+
+  <div class="lab-member">
+    <img src="{{ '' | relative_url }}" alt="">
+    <div class="name">Konstantin Sereda</div>
+    <div class="role">RA, 2026/07 – Present</div>
+  </div>
+
+  <div class="lab-member">
+    <img src="{{ '' | relative_url }}" alt="">
+    <div class="name">Chenyu Zhang (张宸语)</div>
+    <div class="role">RA, 2026/09 – Present</div>
+  </div>
+
+  <div class="lab-member">
+    <img src="{{ '' | relative_url }}" alt="">
+    <div class="name">Ran Cao (曹然)</div>
+    <div class="role">RA, 2026/09 – Present</div>
   </div>
 
 </div>
